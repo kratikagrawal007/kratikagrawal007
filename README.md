@@ -67,41 +67,6 @@ I'm a Product Designer with 2.5 years of experience designing [B2B SaaS / consum
   <img src="https://img.shields.io/badge/Lovable-FF4F8B?style=flat-square&logoColor=white" alt="Lovable"/>
 </p>
 
-## ✨ Featured case studies
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="[case-study-link-1]"><img src="[cover-image-1.png]" alt="[Project 1] cover"/></a>
-      <h4>[Project 1 name]</h4>
-      <p>[One line on the problem]. Redesigned [what], which [result, e.g. raised activation by 23%].</p>
-      <sub><b>Role:</b> Lead Designer · <b>Team:</b> [PM, 4 Eng] · <b>Timeline:</b> [3 months]</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="[case-study-link-2]"><img src="[cover-image-2.png]" alt="[Project 2] cover"/></a>
-      <h4>[Project 2 name]</h4>
-      <p>[One line on the problem]. Built [what], which [result, e.g. cut support tickets by 40%].</p>
-      <sub><b>Role:</b> Product Designer · <b>Team:</b> [..] · <b>Timeline:</b> [..]</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="[case-study-link-3]"><img src="[cover-image-3.png]" alt="[Project 3] cover"/></a>
-      <h4>[Design system name]</h4>
-      <p>Created a [X]-component design system with tokens shared between Figma and code, used by [N] squads.</p>
-      <sub><b>Role:</b> Design Systems Lead · <b>Stack:</b> Figma, Storybook</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="[case-study-link-4]"><img src="[cover-image-4.png]" alt="[Project 4] cover"/></a>
-      <h4>[Side project / concept]</h4>
-      <p>[What it is and why you made it.]</p>
-      <sub><b>Role:</b> Solo · <b>Tools:</b> [Figma, Framer]</sub>
-    </td>
-  </tr>
-</table>
-
-> 💡 Tip: export covers at 1200×675 px, upload them to an `assets/` folder in this repo, and link them as `assets/cover-1.png`.
-
 ## 📦 Repos worth a look
 
 | Repo | What it is | Live |
