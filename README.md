@@ -1,5 +1,4 @@
 
-
 <h1 align="center">Hi, I'm Kratik 👋</h1>
 <h3 align="center">Product Designer crafting simple, human-centred experiences for complex products</h3>
 
@@ -71,12 +70,6 @@ I'm a Product Designer with 2.5 years of experience designing [B2B SaaS / consum
 ## 🏆 Highlights
 
 - 🥇 Best Digital Design Platform Award, Bharat Fintech Awards 2024 (Olyv)
-
-## 📊 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kratikagrawal007&theme=dark&hide_border=true" alt="GitHub streak"/>
-</p>
 
 ---
 
