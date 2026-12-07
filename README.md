@@ -82,8 +82,10 @@ I'm a Product Designer with 2.5 years of experience designing [B2B SaaS / consum
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[username]&show_icons=true&hide_border=true&theme=default" height="160" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[username]&layout=compact&hide_border=true" height="160" alt="Top languages"/>
+  <img src="https://streak-stats.demolab.com?user=kratikagrawal007&theme=dark&hide_border=true" alt="GitHub streak"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kratikagrawal007&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
 </p>
 
 ---
