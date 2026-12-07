@@ -13,7 +13,7 @@
 
 ## 🎨 About me
 
-I'm a Product Designer with 2.5 years of experience designing [B2B SaaS / consumer apps / data platforms]. I work end to end, from research and problem framing through interaction design, prototyping and shipping with engineers.
+I'm a Product Designer with 2.5 years of experience designing B2B SaaS / consumer apps / data platforms. I work end to end, from research and problem framing through interaction design, prototyping and shipping with engineers.
 
 - 🏢 Currently UX Designer at **Zeotap**
 - 🔍 Focused on Design systems / Agentic coding / Data-heavy UX / Accessibility / Gamification
