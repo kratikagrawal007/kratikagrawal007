@@ -1,11 +1,4 @@
-<!--
-  GitHub Profile README — Product Designer template
-  How to use:
-  1. Create a public repo named exactly like your GitHub username (e.g. github.com/janedoe/janedoe).
-  2. Add this file as README.md in that repo.
-  3. Replace everything in [BRACKETS] and the placeholder links/images.
-  4. Delete any section you don't need.
--->
+
 
 <h1 align="center">Hi, I'm Kratik 👋</h1>
 <h3 align="center">Product Designer crafting simple, human-centred experiences for complex products</h3>
@@ -83,9 +76,6 @@ I'm a Product Designer with 2.5 years of experience designing [B2B SaaS / consum
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kratikagrawal007&theme=dark&hide_border=true" alt="GitHub streak"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kratikagrawal007&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
 </p>
 
 ---
